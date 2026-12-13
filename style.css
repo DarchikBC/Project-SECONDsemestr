@@ -5,7 +5,7 @@ html {
 
 body {
   margin: 0;
-  background-color: #222;
+  background-color: #cbcbcb;
   font-family: sans-serif;
 }
 
@@ -23,7 +23,7 @@ body {
   padding: 0;
 }
 
-.header-nav-link {
+.header-nav-list-link {
   position: relative;
   display: block;
   padding: 35px 0;
@@ -54,7 +54,7 @@ body {
   transform: scaleX(1);
 }
 
-.main-section {
+.main-section-nav {
   height: 100vh;
   padding: 40px;
   color: white;
